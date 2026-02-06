@@ -13,7 +13,6 @@ cabal-dev
 .cabal-sandbox/
 cabal.sandbox.config
 *.prof
-*.aux
 *.hp
 *.eventlog
 .stack-work/
@@ -21,3 +20,14 @@ cabal.project.local
 cabal.project.local~
 .HTF/
 .ghc.environment.*
+*.swp
+*.aux
+*.log
+*.pdf
+*.gz
+*.bbl
+*blg
+*.out
+*.rtf
+.DS_Store
+
